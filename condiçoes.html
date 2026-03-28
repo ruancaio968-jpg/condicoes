@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praticando condições</title>
+</head>
+<body>
+    <h1>Seja bem vindo(a)!</h1>
+    Sua nacionalidade:<input type="text" name="textpaís" id="textpaís">
+  <input type="button" value="verificar" onclick="verificar()">  
+  
+    <div id="res" ></div>
+
+    <script>
+      function verificar(){
+        var txtv = document.querySelector('input#textpaís');
+        var res = document.querySelector('div#res');
+        var país = txtv.value; //errei nessa linha pq nao coloquei a variavel certa e nem o '.' value
+        //n posso dar esses vcl, sempre lembrar de trazer a variavel
+       
+        if(país == 'Brasil'){
+            res.innerHTML += `<p>Você é Brasileiro</p>`; //errei por conta do sinal de '+' q faltou antes do sinal de '='
+        }else{
+            res.innerHTML += `<p>Você é Estrangeiro</p>`;
+        }
+      }
+    </script>
+
+</body>
+</html>
